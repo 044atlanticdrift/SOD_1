@@ -1,0 +1,6 @@
+.git
+.env
+.venv
+**/.ipynb_checkpoints
+**/__pycache__
+data/processed
